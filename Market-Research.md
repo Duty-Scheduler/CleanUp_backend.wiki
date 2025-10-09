@@ -34,6 +34,14 @@ Nghiên cứu này phân tích các ứng dụng hiện có trên thị trườn
     * **Giao bài & Chấm điểm:** Tích hợp sẵn công cụ Assignments để quản lý bài tập và điểm số.
     * **Chia sẻ tài liệu:** Dễ dàng chia sẻ file, tích hợp OneNote Class Notebook để tổ chức tài nguyên học tập.
 
+### e. Excel / Google Sheets
+* **Đối tượng:** Mọi cá nhân, nhóm, doanh nghiệp cần quản lý dữ liệu linh hoạt, bao gồm cả việc theo dõi công việc thủ công.
+* **Tính năng chính:**
+    * **Bảng tính & Ô (Grid & Cells):** Giao diện dạng lưới vô cùng linh hoạt, cho phép người dùng tự thiết kế cách theo dõi công việc, mỗi dòng là một nhiệm vụ, mỗi cột là một thuộc tính (người thực hiện, ngày tháng, trạng thái).
+    * **Công thức & Hàm (Formulas & Functions):** Tự động hóa các phép tính, thống kê (ví dụ: đếm số lần trễ hạn, tính tổng điểm phạt) nhưng đòi hỏi người dùng phải biết cách thiết lập.
+    * **Định dạng có điều kiện (Conditional Formatting):** Tự động tô màu các ô dựa trên giá trị (ví dụ: tô đỏ các task đã trễ hạn, tô xanh các task đã hoàn thành) để theo dõi trực quan hơn.
+    * **Chia sẻ & Cộng tác (Sharing & Collaboration - Google Sheets):** Cho phép nhiều người cùng xem và chỉnh sửa một trang tính theo thời gian thực, rất hữu ích cho việc cập nhật chung.
+
 ---
 
 ## 2. Bảng So Sánh Tính Năng (Feature Comparison Matrix)
