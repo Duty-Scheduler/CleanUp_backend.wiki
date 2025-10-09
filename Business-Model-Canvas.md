@@ -16,6 +16,8 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 9.  [Cost Structure (Cơ cấu chi phí)](#9-cost-structure-cơ-cấu-chi-phí)
 
 ---
+![Bussiness Model Canvas](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/business-model-canvas.jpg)
+---
 
 ### 1. Customer Segments (Phân khúc Khách hàng)
 > Đây là những nhóm đối tượng hoặc tổ chức mà ứng dụng của chúng ta hướng đến để phục vụ. Việc xác định rõ nhóm khách hàng mục tiêu là bước đầu tiên để xây dựng sản phẩm phù hợp.
