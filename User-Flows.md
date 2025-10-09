@@ -30,7 +30,7 @@ Luồng này mô tả các hành động chính liên quan đến việc tạo, 
         * Admin có thể **Xóa nhóm**. Nếu xác nhận, nhóm sẽ bị xóa vĩnh viễn.
     * Nếu là **Thành viên thường (User)**: Người dùng chỉ có thể **Xem thông tin** và thực hiện hành động **Rời nhóm**. Nếu xác nhận, người dùng sẽ rời khỏi nhóm thành công.
 
-![Sơ đồ luồng Quản lý Nhóm](https://storage.googleapis.com/agent-tools-public-v2/GroupManagement.png)
+![Sơ đồ luồng Quản lý Nhóm](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/GroupManagement.png)
 
 ---
 
@@ -63,4 +63,4 @@ Luồng này mô tả cách Admin/Collab thiết lập hình phạt và cách c�
         * **Cập nhật người phụ trách:** Gán công việc này cho một hoặc nhiều thành viên (User).
         * **Xác nhận:** Sau khi xác nhận, Task được tạo và giao thành công.
 
-![Sơ đồ luồng Hệ thống Penalty](https://storage.googleapis.com/agent-tools-public-v2/PenaltyManagement.png)
+![Sơ đồ luồng Hệ thống Penalty](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/PenaltyManagement.png)
