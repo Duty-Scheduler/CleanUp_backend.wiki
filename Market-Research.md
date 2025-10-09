@@ -2,6 +2,18 @@
 
 Nghiên cứu này phân tích các ứng dụng hiện có trên thị trường để xác định các tính năng phổ biến, điểm mạnh, điểm yếu và tìm ra khoảng trống thị trường cho "Ứng dụng Quản lý Trực Nhật".
 
+## Mục lục
+1.  [Phân Tích Đối Thủ Cạnh Tranh (Competitive Analysis)](#1-phân-tích-đối-thủ-cạnh-tranh-competitive-analysis)
+    * [a. ClassDojo](#a-classdojo)
+    * [b. Google Classroom](#b-google-classroom)
+    * [c. Trello](#c-trello)
+    * [d. Microsoft Teams (Education)](#d-microsoft-teams-education)
+    * [e. Excel / Google Sheets](#e-excel--google-sheets)
+2.  [Bảng So Sánh Tính Năng (Feature Comparison Matrix)](#2-bảng-so-sánh-tính-năng-feature-comparison-matrix)
+3.  [Phân Tích Cơ Hội & Khoảng Trống Thị Trường (Insights & Opportunities)](#3-phân-tích-cơ-hội--khoảng-trống-thị-trường-insights--opportunities)
+
+---
+
 ## 1. Phân Tích Đối Thủ Cạnh Tranh (Competitive Analysis)
 
 ### a. ClassDojo
