@@ -1,6 +1,6 @@
 # Ứng dụng Quản lý Trực Nhật (Clean Up)
 
-**Slogan:** Tổ chức công việc nhóm, đơn giản và hiệu quả.
+## **_Tổ chức công việc nhóm, đơn giản và hiệu quả._**
 
 ## 1. Project Purpose and Goals (Mục tiêu Dự án)
 
