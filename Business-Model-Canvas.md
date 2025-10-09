@@ -1,26 +1,46 @@
 # The Business Model Canvas - Mô hình Kinh doanh
 
-Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của dự án "Ứng dụng Quản lý Trực Nhật" một cách trực quan. Dưới đây là chi tiết 10 yếu tố cốt lõi của mô hình.
+Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của dự án "Ứng dụng Quản lý Trực Nhật" một cách trực quan, dựa trên các dữ liệu khảo sát thực tế từ người dùng tiềm năng.
 
 ---
 
 ## Mục lục (Table of Contents)
-1.  [Customer Segments (Phân khúc Khách hàng)](#1-customer-segments-phân-khúc-khách-hàng)
-2.  [Value Propositions (Giải pháp Giá trị)](#2-value-propositions-giải-pháp-giá-trị)
-3.  [Channels (Kênh phân phối)](#3-channels-kênh-phân-phối)
-4.  [Customer Relationships (Quan hệ Khách hàng)](#4-customer-relationships-quan-hệ-khách-hàng)
-5.  [Revenue Streams (Dòng doanh thu)](#5-revenue-streams-dòng-doanh-thu)
-6.  [Key Resources (Nguồn lực chính)](#6-key-resources-nguồn-lực-chính)
-7.  [Key Activities (Hoạt động chính)](#7-key-activities-hoạt-động-chính)
-8.  [Key Partners (Đối tác chính)](#8-key-partners-đối-tác-chính)
-9.  [Cost Structure (Cơ cấu chi phí)](#9-cost-structure-cơ-cấu-chi-phí)
-10. [Unique Value Proposition vs. Competitors (Giá trị Khác biệt so với Đối thủ)](#10-unique-value-proposition-vs-competitors-giá-trị-khác-biệt-so-với-đối-thủ)
+1.  [Minh chứng từ Khảo sát (Evidence from Survey)](#1-minh-chứng-từ-khảo-sát-evidence-from-survey)
+2.  [Customer Segments (Phân khúc Khách hàng)](#2-customer-segments-phân-khúc-khách-hàng)
+3.  [Value Propositions (Giải pháp Giá trị)](#3-value-propositions-giải-pháp-giá-trị)
+4.  [Channels (Kênh phân phối)](#4-channels-kênh-phân-phối)
+5.  [Customer Relationships (Quan hệ Khách hàng)](#5-customer-relationships-quan-hệ-khách-hàng)
+6.  [Revenue Streams (Dòng doanh thu)](#6-revenue-streams-dòng-doanh-thu)
+7.  [Key Resources (Nguồn lực chính)](#7-key-resources-nguồn-lực-chính)
+8.  [Key Activities (Hoạt động chính)](#8-key-activities-hoạt-động-chính)
+9.  [Key Partners (Đối tác chính)](#9-key-partners-đối-tác-chính)
+10. [Cost Structure (Cơ cấu chi phí)](#10-cost-structure-cơ-cấu-chi-phí)
+11. [Unique Value Proposition vs. Competitors (Giá trị Khác biệt so với Đối thủ)](#11-unique-value-proposition-vs-competitors-giá-trị-khác-biệt-so-với-đối-thủ)
 
 ---
 ![Bussiness Model Canvas](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/business-model-canvas.jpg?raw=true)
 ---
 
-### 1. Customer Segments (Phân khúc Khách hàng)
+### 1. Minh chứng từ Khảo sát (Evidence from Survey)
+
+Các quyết định trong mô hình kinh doanh này được củng cố bởi kết quả từ một cuộc khảo sát với **85 người dùng tiềm năng**.
+
+* **Xác định đúng đối tượng và môi trường:** Khảo sát cho thấy nhu cầu lớn nhất đến từ **Lớp học (42.4%)** và **Ký túc xá (27.1%)**, khẳng định đây là hai phân khúc khách hàng cốt lõi.
+
+    ![Biểu đồ các nhóm cần sử dụng ứng dụng](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/cau1.png?raw=true)
+
+* **Xác định đúng nhân khẩu học:** **91.8%** người trả lời là **Học sinh/Sinh viên** và **85.9%** thuộc độ tuổi **18-22**. Dữ liệu này hoàn toàn trùng khớp với phân khúc khách hàng mục tiêu mà dự án đã xác định.
+
+    ![Biểu đồ nghề nghiệp người dùng](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/cau4.png?raw=true)
+    ![Biểu đồ độ tuổi người dùng](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/cau3.png?raw=true)
+
+* **Xác định đúng "Nỗi đau" của thị trường:** Khi được hỏi về cách quản lý hiện tại, các phương pháp phổ biến nhất đều là thủ công và thiếu hiệu quả: **Group chat (60%)**, **Nhắc nhở miệng (49.4%)**, và **Bảng giấy (47.1%)**. Điều này cho thấy một khoảng trống lớn cho một giải pháp tự động và có hệ thống.
+
+    ![Biểu đồ các phương pháp quản lý trực nhật hiện tại](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/cau7.png?raw=true)
+
+---
+
+### 2. Customer Segments (Phân khúc Khách hàng)
 > Đây là những nhóm đối tượng hoặc tổ chức mà ứng dụng của chúng ta hướng đến để phục vụ. Việc xác định rõ nhóm khách hàng mục tiêu là bước đầu tiên để xây dựng sản phẩm phù hợp.
 
 **Áp dụng trong dự án:**
@@ -29,7 +49,7 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-### 2. Value Propositions (Giải pháp Giá trị)
+### 3. Value Propositions (Giải pháp Giá trị)
 > Đây là những giá trị, lợi ích mà sản phẩm mang lại để giải quyết vấn đề của khách hàng. Nó trả lời cho câu hỏi: "Tại sao người dùng nên chọn ứng dụng của chúng ta?".
 
 **Áp dụng trong dự án:**
@@ -40,7 +60,7 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-### 3. Channels (Kênh phân phối)
+### 4. Channels (Kênh phân phối)
 > Đây là những cách thức mà chúng ta tiếp cận và giao tiếp với khách hàng để mang lại giá trị cho họ.
 
 **Áp dụng trong dự án:**
@@ -51,7 +71,7 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-### 4. Customer Relationships (Quan hệ Khách hàng)
+### 5. Customer Relationships (Quan hệ Khách hàng)
 > Mô tả cách chúng ta tương tác và duy trì mối quan hệ với người dùng.
 
 **Áp dụng trong dự án:**
@@ -61,7 +81,7 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-### 5. Revenue Streams (Dòng doanh thu)
+### 6. Revenue Streams (Dòng doanh thu)
 > Mô tả cách chúng ta tạo ra doanh thu từ các giải pháp giá trị đã cung cấp.
 
 **Áp dụng trong dự án:**
@@ -72,7 +92,7 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-### 6. Key Resources (Nguồn lực chính)
+### 7. Key Resources (Nguồn lực chính)
 > Đây là những tài sản quan trọng nhất cần có để mô hình kinh doanh hoạt động.
 
 **Áp dụng trong dự án:**
@@ -82,7 +102,7 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-### 7. Key Activities (Hoạt động chính)
+### 8. Key Activities (Hoạt động chính)
 > Đây là những công việc quan trọng nhất mà chúng ta phải làm để mô hình kinh doanh thành công.
 
 **Áp dụng trong dự án:**
@@ -93,7 +113,7 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-### 8. Key Partners (Đối tác chính)
+### 9. Key Partners (Đối tác chính)
 > Đây là những đối tác, nhà cung cấp bên ngoài giúp mô hình kinh doanh của chúng ta hoạt động hiệu quả hơn.
 
 **Áp dụng trong dự án:**
@@ -103,7 +123,7 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-### 9. Cost Structure (Cơ cấu chi phí)
+### 10. Cost Structure (Cơ cấu chi phí)
 > Mô tả tất cả các chi phí cần thiết để vận hành mô hình kinh doanh.
 
 **Áp dụng trong dự án:**
@@ -113,7 +133,7 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-### 10. Unique Value Proposition vs. Competitors (Giá trị Khác biệt so với Đối thủ)
+### 11. Unique Value Proposition vs. Competitors (Giá trị Khác biệt so với Đối thủ)
 > Điểm khác biệt lớn nhất của "Ứng dụng Quản lý Trực Nhật" không nằm ở việc quản lý công việc, mà ở việc **chuyên môn hóa** cho một nhu cầu cụ thể mà các đối thủ cạnh tranh thường bỏ qua.
 
 | Yếu tố so sánh | Các công cụ chung (Trello, Excel, Teams) | Ứng dụng Quản lý Trực Nhật (Điểm khác biệt) |
