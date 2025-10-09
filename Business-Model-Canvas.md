@@ -4,16 +4,16 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-###**1. Customer Segments (Phân khúc Khách hàng)**
-* **** Đây là những nhóm đối tượng hoặc tổ chức mà ứng dụng của chúng ta hướng đến để phục vụ. Việc xác định rõ nhóm khách hàng mục tiêu là bước đầu tiên để xây dựng sản phẩm phù hợp.
+**1. Customer Segments (Phân khúc Khách hàng)**
+* ** Đây là những nhóm đối tượng hoặc tổ chức mà ứng dụng của chúng ta hướng đến để phục vụ. Việc xác định rõ nhóm khách hàng mục tiêu là bước đầu tiên để xây dựng sản phẩm phù hợp.
 * **Áp dụng trong dự án:**
     * **Học sinh, sinh viên:** Đặc biệt là những người ở ký túc xá, chung cư mini, hoặc tham gia các câu lạc bộ cần phân chia công việc chung. Độ tuổi mục tiêu chính là **18-22**.
     * **Giáo viên, cán bộ quản lý ký túc xá, trưởng nhóm CLB:** Những người có vai trò quản lý, cần một công cụ để giám sát và phân công nhiệm vụ hiệu quả.
 
 ---
 
-###**2. Value Propositions (Giải pháp Giá trị)**
-* **** Đây là những giá trị, lợi ích mà sản phẩm mang lại để giải quyết vấn đề của khách hàng. Nó trả lời cho câu hỏi: "Tại sao người dùng nên chọn ứng dụng của chúng ta?".
+**2. Value Propositions (Giải pháp Giá trị)**
+* ** Đây là những giá trị, lợi ích mà sản phẩm mang lại để giải quyết vấn đề của khách hàng. Nó trả lời cho câu hỏi: "Tại sao người dùng nên chọn ứng dụng của chúng ta?".
 * **Áp dụng trong dự án:**
     * **Tự động sắp lịch công bằng:** Giảm thiểu tranh cãi và thiên vị trong việc phân công.
     * **Thông báo nhắc nhở qua điện thoại:** Giúp thành viên không quên nhiệm vụ.
@@ -22,8 +22,8 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-###**3. Channels (Kênh phân phối)**
-* **** Đây là những cách thức mà chúng ta tiếp cận và giao tiếp với khách hàng để mang lại giá trị cho họ.
+**3. Channels (Kênh phân phối)**
+* ** Đây là những cách thức mà chúng ta tiếp cận và giao tiếp với khách hàng để mang lại giá trị cho họ.
 * **Áp dụng trong dự án:**
     * **App di động (Android/iOS):** Kênh chính để người dùng tải và sử dụng sản phẩm.
     * **Web:** Phiên bản trên trình duyệt cho người quản lý.
@@ -32,8 +32,8 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-###**4. Customer Relationships (Quan hệ Khách hàng)**
-* **** Mô tả cách chúng ta tương tác và duy trì mối quan hệ với người dùng.
+**4. Customer Relationships (Quan hệ Khách hàng)**
+* ** Mô tả cách chúng ta tương tác và duy trì mối quan hệ với người dùng.
 * **Áp dụng trong dự án:**
     * **Tự phục vụ qua app:** Người dùng tự tải, tự tạo nhóm và sử dụng các tính năng có sẵn.
     * **Phản hồi trong ứng dụng, hỗ trợ kỹ thuật:** Cung cấp kênh để người dùng báo lỗi, yêu cầu tính năng mới.
@@ -41,8 +41,8 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-###**5. Revenue Streams (Dòng doanh thu)**
-* **** Mô tả cách chúng ta tạo ra doanh thu từ các giải pháp giá trị đã cung cấp.
+**5. Revenue Streams (Dòng doanh thu)**
+* ** Mô tả cách chúng ta tạo ra doanh thu từ các giải pháp giá trị đã cung cấp.
 * **Áp dụng trong dự án:**
     * **Miễn phí cơ bản:** Cho phép người dùng cá nhân và nhóm nhỏ sử dụng miễn phí để thu hút lượng lớn người dùng ban đầu.
     * **Gói nâng cao cho trường/CLB:** Bán các gói trả phí cho các tổ chức lớn với các tính năng quản lý cao cấp hơn.
@@ -51,8 +51,8 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-###**6. Key Resources (Nguồn lực chính)**
-* **Giải thích:** Đây là những tài sản quan trọng nhất cần có để mô hình kinh doanh hoạt động.
+**6. Key Resources (Nguồn lực chính)**
+* ** Đây là những tài sản quan trọng nhất cần có để mô hình kinh doanh hoạt động.
 * **Áp dụng trong dự án:**
     * **Đội phát triển, máy chủ, cơ sở dữ liệu:** Nguồn lực con người và hạ tầng kỹ thuật để xây dựng và vận hành app.
     * **Ứng dụng di động & web:** Chính là sản phẩm, tài sản trí tuệ cốt lõi.
@@ -60,8 +60,8 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-###**7. Key Activities (Hoạt động chính)**
-* **** Đây là những công việc quan trọng nhất mà chúng ta phải làm để mô hình kinh doanh thành công.
+**7. Key Activities (Hoạt động chính)**
+* ** Đây là những công việc quan trọng nhất mà chúng ta phải làm để mô hình kinh doanh thành công.
 * **Áp dụng trong dự án:**
     * **Phát triển, bảo trì app:** Công việc liên tục để xây dựng tính năng mới và sửa lỗi.
     * **Xử lý lịch trực tự động:** Phát triển và cải tiến thuật toán cốt lõi của sản phẩm.
@@ -70,8 +70,8 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-###**8. Key Partners (Đối tác chính)**
-* **Giải thích:** Đây là những đối tác, nhà cung cấp bên ngoài giúp mô hình kinh doanh của chúng ta hoạt động hiệu quả hơn.
+**8. Key Partners (Đối tác chính)**
+* **Đây là những đối tác, nhà cung cấp bên ngoài giúp mô hình kinh doanh của chúng ta hoạt động hiệu quả hơn.
 * **Áp dụng trong dự án:**
     * **Trường học, CLB, ký túc xá, nhà trọ:** Là các đối tác giúp triển khai và lan tỏa ứng dụng đến đúng đối tượng người dùng.
     * **Nhà phát triển phần mềm:** Có thể là các cá nhân hoặc công ty hợp tác để phát triển sản phẩm.
@@ -79,8 +79,8 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 
 ---
 
-### **9. Cost Structure (Cơ cấu chi phí)**
-* **Giải thích:** Mô tả tất cả các chi phí cần thiết để vận hành mô hình kinh doanh.
+**9. Cost Structure (Cơ cấu chi phí)**
+* ** Mô tả tất cả các chi phí cần thiết để vận hành mô hình kinh doanh.
 * **Áp dụng trong dự án:**
     * **Phát triển phần mềm, duy trì server:** Chi phí cho hạ tầng kỹ thuật và lương cho đội ngũ phát triển.
     * **Marketing, nhân sự, hỗ trợ khách hàng:** Chi phí để quảng bá sản phẩm và vận hành.
