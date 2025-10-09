@@ -44,14 +44,14 @@
 
 Dưới đây là bảng phân tích mức độ ưu tiên cho các tính năng trong giai đoạn MVP. Tính năng "Thông báo & Nhắc hẹn" được xác định là quan trọng nhưng sẽ được phát triển ở giai đoạn sau (Phase 2) để tập trung nguồn lực cho các chức năng cốt lõi nhất.
 
-| Tính năng | Mức độ ảnh hưởng | Nỗ lực thực hiện
+| Tính năng | Mức độ ảnh hưởng | Nỗ lực thực hiện | Ưu tiên MVP |
 | :--- | :--- | :--- | :--- |
-| **Quản lý nhóm** | Cao | Trung bình| 
-| **Phân quyền** | Cao | Trung bình |
-| **Quản lý công việc** | Rất cao | Cao |
-| **Hệ thống penalty** | Trung bình | Trung bình |
-| **Bảo mật & quyền truy cập** | Rất cao | Trung bình |
-| **Thông báo & nhắc hẹn** | Trung bình | Cao |
+| **Quản lý nhóm** | Cao | Trung bình | ✅ |
+| **Phân quyền** | Cao | Trung bình | ✅ |
+| **Quản lý công việc** | Rất cao | Cao | ✅ |
+| **Hệ thống penalty** | Trung bình | Trung bình | ✅ |
+| **Bảo mật & quyền truy cập** | Rất cao | Trung bình | ✅ |
+| **Thông báo & nhắc hẹn** | Trung bình | Cao | 🔜 (Phase 2) |
 
 ---
 
