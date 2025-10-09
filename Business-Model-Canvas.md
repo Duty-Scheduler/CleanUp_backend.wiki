@@ -1,6 +1,6 @@
 # The Business Model Canvas - Mô hình Kinh doanh
 
-Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của dự án "Ứng dụng Quản lý Trực Nhật" một cách trực quan. Dưới đây là chi tiết 9 yếu tố cốt lõi của mô hình.
+Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của dự án "Ứng dụng Quản lý Trực Nhật" một cách trực quan. Dưới đây là chi tiết 10 yếu tố cốt lõi của mô hình.
 
 ---
 
@@ -14,9 +14,10 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 7.  [Key Activities (Hoạt động chính)](#7-key-activities-hoạt-động-chính)
 8.  [Key Partners (Đối tác chính)](#8-key-partners-đối-tác-chính)
 9.  [Cost Structure (Cơ cấu chi phí)](#9-cost-structure-cơ-cấu-chi-phí)
+10. [Unique Value Proposition vs. Competitors (Giá trị Khác biệt so với Đối thủ)](#10-unique-value-proposition-vs-competitors-giá-trị-khác-biệt-so-với-đối-thủ)
 
 ---
-![Bussiness Model Canvas](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/business-model-canvas.jpg)
+![Bussiness Model Canvas](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/business-model-canvas.jpg?raw=true)
 ---
 
 ### 1. Customer Segments (Phân khúc Khách hàng)
@@ -56,7 +57,7 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 **Áp dụng trong dự án:**
 * **Tự phục vụ qua app:** Người dùng tự tải, tự tạo nhóm và sử dụng các tính năng có sẵn.
 * **Phản hồi trong ứng dụng, hỗ trợ kỹ thuật:** Cung cấp kênh để người dùng báo lỗi, yêu cầu tính năng mới.
-* **Cập nhật tính năng theo góp ý:** Lắng nghe và cải tiến sản phẩm dựa trên nhuều cầu thực tế của người dùng để xây dựng lòng trung thành.
+* **Cập nhật tính năng theo góp ý:** Lắng nghe và cải tiến sản phẩm dựa trên nhu cầu thực tế của người dùng để xây dựng lòng trung thành.
 
 ---
 
@@ -109,3 +110,19 @@ Mô hình này giúp phân tích và trình bày kế hoạch kinh doanh của d
 * **Phát triển phần mềm, duy trì server:** Chi phí cho hạ tầng kỹ thuật và lương cho đội ngũ phát triển.
 * **Marketing, nhân sự, hỗ trợ khách hàng:** Chi phí để quảng bá sản phẩm và vận hành.
 * **Tích hợp hệ thống:** Chi phí nếu cần kết nối với các phần mềm khác.
+
+---
+
+### 10. Unique Value Proposition vs. Competitors (Giá trị Khác biệt so với Đối thủ)
+> Điểm khác biệt lớn nhất của "Ứng dụng Quản lý Trực Nhật" không nằm ở việc quản lý công việc, mà ở việc **chuyên môn hóa** cho một nhu cầu cụ thể mà các đối thủ cạnh tranh thường bỏ qua.
+
+| Yếu tố so sánh | Các công cụ chung (Trello, Excel, Teams) | Ứng dụng Quản lý Trực Nhật (Điểm khác biệt) |
+| :--- | :--- | :--- |
+| **Mục đích sử dụng** | Quản lý dự án, công việc chung, linh hoạt nhưng phức tạp. | **Chuyên biệt cho trực nhật**, tập trung giải quyết một vấn đề duy nhất. |
+| **Minh chứng hoàn thành** | Không phải tính năng cốt lõi (chỉ đính kèm file chung chung). | **Bắt buộc gửi ảnh minh chứng**, tạo ra sự minh bạch tuyệt đối. |
+| **Tự động hóa & Nhắc nhở** | Yêu cầu thiết lập thủ công, dễ quên. | **Tự động xoay vòng lịch trực** và gửi thông báo nhắc nhở đến hạn. |
+| **Hệ thống Thi đua** | Hầu như không có. | **Tích hợp hệ thống Penalty (phạt)**, tạo ra động lực và trách nhiệm. |
+| **Đối tượng & Giao diện** | Hướng tới môi trường doanh nghiệp, nhiều tính năng thừa. | **Thiết kế tối giản cho sinh viên**, dễ sử dụng ngay lập tức. |
+
+**Tóm lại, giá trị độc nhất của chúng ta là:**
+**Cung cấp một giải pháp chuyên biệt, tự động và minh bạch cho việc quản lý trực nhật, giúp các nhóm sinh viên tiết kiệm thời gian, giảm thiểu xung đột và xây dựng tinh thần trách nhiệm, điều mà không một công cụ quản lý công việc đa năng nào có thể làm tốt bằng.**
