@@ -2,6 +2,17 @@
 
 Đây là danh sách các tính năng cốt lõi sẽ được phát triển trong phiên bản sản phẩm khả dụng tối thiểu (MVP) của "Ứng dụng Quản lý Trực Nhật" để giải quyết những vấn đề cấp bách nhất của người dùng.
 
+## Mục lục
+* [1. Tạo & Quản lý Nhóm (Group Management)](#1-tạo--quản-lý-nhóm-group-management)
+* [2. Hệ thống Phân Quyền (Role System)](#2-hệ-thống-phân-quyền-role-system)
+* [3. Quản lý Công Việc (Task Management)](#3-quản-lý-công-việc-task-management)
+* [4. Hệ thống Penalty (Phạt & Đánh Giá)](#4-hệ-thống-penalty-phạt--đánh-giá)
+* [5. Bảo Mật & Quyền Truy Cập (Privacy & Access Control)](#5-bảo-mật--quyền-truy-cập-privacy--access-control)
+* [MVP Prioritization (Impact–Effort Matrix)](#mvp-prioritization-impacteffort-matrix)
+* [MVP Deliverables (Kết quả mong đợi)](#mvp-deliverables-kết-quả-mong-đợi)
+
+---
+
 ### 1. Tạo & Quản lý Nhóm (Group Management)
 * **Mục tiêu:** Cho phép người dùng tạo nhóm, tham gia nhóm và quản lý quyền truy cập.
 * **Chức năng chính:**
