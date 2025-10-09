@@ -2,6 +2,17 @@
 
 Tài liệu này mô tả các luồng tương tác chính của người dùng với các tính năng cốt lõi trong ứng dụng, bao gồm Quản lý Nhóm và Hệ thống Penalty & Công việc.
 
+## Mục lục
+1.  [Luồng Quản lý Nhóm (Group Management Flow)](#1-luồng-quản-lý-nhóm-group-management-flow)
+    * [a. Luồng Tạo Nhóm Mới](#a-luồng-tạo-nhóm-mới)
+    * [b. Luồng Tham Gia Nhóm](#b-luồng-tham-gia-nhóm)
+    * [c. Luồng Xem và Chỉnh sửa Thông tin Nhóm](#c-luồng-xem-và-chỉnh-sửa-thông-tin-nhóm)
+2.  [Luồng Hệ thống Penalty & Công việc (Penalty & Task Management Flow)](#2-luồng-hệ-thống-penalty--công-việc-penalty--task-management-flow)
+    * [a. Luồng Thiết lập Hệ thống Penalty](#a-luồng-thiết-lập-hệ-thống-penalty)
+    * [b. Luồng Quản lý Công việc (Task)](#b-luồng-quản-lý-công-việc-task)
+
+---
+
 ## 1. Luồng Quản lý Nhóm (Group Management Flow)
 
 Luồng này mô tả các hành động chính liên quan đến việc tạo, tham gia và quản lý một nhóm trong ứng dụng.
@@ -30,7 +41,7 @@ Luồng này mô tả các hành động chính liên quan đến việc tạo, 
         * Admin có thể **Xóa nhóm**. Nếu xác nhận, nhóm sẽ bị xóa vĩnh viễn.
     * Nếu là **Thành viên thường (User)**: Người dùng chỉ có thể **Xem thông tin** và thực hiện hành động **Rời nhóm**. Nếu xác nhận, người dùng sẽ rời khỏi nhóm thành công.
 
-![Sơ đồ luồng Quản lý Nhóm](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/GroupManagement.png)
+![Sơ đồ luồng Quản lý Nhóm](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/GroupManagement.png?raw=true)
 
 ---
 
@@ -63,4 +74,4 @@ Luồng này mô tả cách Admin/Collab thiết lập hình phạt và cách c�
         * **Cập nhật người phụ trách:** Gán công việc này cho một hoặc nhiều thành viên (User).
         * **Xác nhận:** Sau khi xác nhận, Task được tạo và giao thành công.
 
-![Sơ đồ luồng Hệ thống Penalty](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/PenaltyManagement.png)
+![Sơ đồ luồng Hệ thống Penalty](https://github.com/Duty-Scheduler/CleanUp_document/blob/main/assets/PenaltyManagement.png?raw=true)
