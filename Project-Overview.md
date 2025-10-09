@@ -2,7 +2,7 @@
 
 ## **_Tổ chức công việc nhóm, đơn giản và hiệu quả._**
 
-## 1. Project Purpose and Goals (Mục tiêu Dự án)
+## Project Purpose and Goals (Mục tiêu Dự án)
 
 Dự án này nhằm mục đích xây dựng một ứng dụng di động giúp các nhóm (như ký túc xá, văn phòng, câu lạc bộ) quản lý và theo dõi các công việc chung một cách minh bạch và công bằng.
 
