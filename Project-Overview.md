@@ -1,4 +1,4 @@
-# Ứng dụng Quản lý Trực Nhật (Duty Roster Management App)
+# Ứng dụng Quản lý Trực Nhật (Clean Up)
 
 **Slogan:** Tổ chức công việc nhóm, đơn giản và hiệu quả.
 
