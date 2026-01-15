@@ -62,8 +62,8 @@ Nghiên cứu này phân tích các ứng dụng hiện có trên thị trườn
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Tạo nhóm/lớp** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Phân công nhiệm vụ** | Gián tiếp | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **Nhắc hẹn tự động** | ❌ | Hạn nộp | ✅ | ✅ | ❌ | ✅ |
-| **Gửi minh chứng (ảnh)** | ❌ | Nộp file | Đính kèm | ✅ | ❌ | ✅ |
+| **Nhắc hẹn tự động** | ❌ | Hạn nộp | ✅ | ✅ | ❌ | ❌ |
+| **Gửi minh chứng (ảnh)** | ❌ | Nộp file | Đính kèm | ✅ | ❌ | ❌ |
 | **Tối ưu cho KTX / trực nhật** | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 | **Giao diện đơn giản, dễ dùng** | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
 
